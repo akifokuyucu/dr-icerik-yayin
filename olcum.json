@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-11-29T14:13:13+00:00",
+  "guncelleme": "2026-11-30T16:53:11+00:00",
   "hesap": {
     "kullanici": "dr.ahmetakif",
-    "takipci": 42,
+    "takipci": 44,
     "post": 9,
-    "tarih": "2026-11-29T14:13:13+00:00"
+    "tarih": "2026-11-30T16:53:11+00:00"
   },
   "takipci_gecmis": {
     "2026-10-20": 16,
@@ -47,18 +47,19 @@
     "2026-11-26": 42,
     "2026-11-27": 42,
     "2026-11-28": 42,
-    "2026-11-29": 42
+    "2026-11-29": 42,
+    "2026-11-30": 44
   },
   "haftalik": {
-    "baslangic": "2026-11-22",
-    "bitis": "2026-11-29",
+    "baslangic": "2026-11-23",
+    "bitis": "2026-11-30",
     "yeni_postlar": [],
     "kesinlesen": [],
     "takipci": {
-      "simdi": 42,
+      "simdi": 44,
       "once": 41,
-      "once_tarih": "2026-11-22",
-      "degisim": 1
+      "once_tarih": "2026-11-23",
+      "degisim": 3
     }
   },
   "postlar": {
@@ -458,14 +459,14 @@
       "notion_id": "40b9ef6b71208155b834f546fcaf7e56",
       "baglanti": "https://www.instagram.com/reel/DfaHLvagGVf/",
       "son": {
-        "reach": 1349,
-        "views": 1586,
+        "reach": 1351,
+        "views": 1587,
         "saved": 4,
         "shares": 2,
         "likes": 20,
         "comments": 0,
         "total_interactions": 26,
-        "tarih": "2026-11-29T14:13:13+00:00"
+        "tarih": "2026-11-30T16:53:11+00:00"
       },
       "oran": {
         "kaydetme": 0.003,
