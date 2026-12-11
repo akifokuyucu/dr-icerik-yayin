@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-10T20:51:13+00:00",
+  "guncelleme": "2026-12-11T21:56:28+00:00",
   "hesap": {
     "kullanici": "dr.ahmetakif",
-    "takipci": 45,
+    "takipci": 46,
     "post": 9,
-    "tarih": "2026-12-10T20:51:13+00:00"
+    "tarih": "2026-12-11T21:56:28+00:00"
   },
   "takipci_gecmis": {
     "2026-10-20": 16,
@@ -57,18 +57,19 @@
     "2026-12-07": 45,
     "2026-12-08": 45,
     "2026-12-09": 45,
-    "2026-12-10": 45
+    "2026-12-10": 45,
+    "2026-12-11": 46
   },
   "haftalik": {
-    "baslangic": "2026-12-03",
-    "bitis": "2026-12-10",
+    "baslangic": "2026-12-04",
+    "bitis": "2026-12-11",
     "yeni_postlar": [],
     "kesinlesen": [],
     "takipci": {
-      "simdi": 45,
+      "simdi": 46,
       "once": 45,
-      "once_tarih": "2026-12-03",
-      "degisim": 0
+      "once_tarih": "2026-12-04",
+      "degisim": 1
     }
   },
   "postlar": {
